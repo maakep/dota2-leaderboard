@@ -18,13 +18,13 @@
   },
   {
     "rank": 4,
-    "name": "Niku",
-    "team_id": 36,
-    "team_tag": "NAVI"
+    "name": "DM"
   },
   {
     "rank": 5,
-    "name": "DM"
+    "name": "Niku",
+    "team_id": 36,
+    "team_tag": "NAVI"
   },
   {
     "rank": 6,
@@ -105,16 +105,16 @@
     "country": "ru"
   },
   {
-    "rank": 19,
-    "name": "savemegod",
-    "country": "ad"
-  },
-  {
-    "rank": 20,
+    "rank": 18,
     "name": "Malr1ne",
     "team_id": 2163,
     "team_tag": "Liquid",
     "country": "af"
+  },
+  {
+    "rank": 20,
+    "name": "savemegod",
+    "country": "ad"
   },
   {
     "rank": 21,
@@ -125,14 +125,14 @@
   },
   {
     "rank": 22,
-    "name": "krol9ash)",
-    "team_id": 10164236,
-    "team_tag": "PC"
+    "name": "panto",
+    "country": "ru"
   },
   {
     "rank": 23,
-    "name": "panto",
-    "country": "ru"
+    "name": "krol9ash)",
+    "team_id": 10164236,
+    "team_tag": "PC"
   },
   {
     "rank": 24,
@@ -167,25 +167,25 @@
   },
   {
     "rank": 29,
-    "name": "Doom"
-  },
-  {
-    "rank": 30,
     "name": "Saksa",
     "team_id": 9823272,
     "team_tag": "TY",
     "country": "mk"
   },
   {
-    "rank": 31,
+    "rank": 30,
     "name": "sunep"
   },
   {
-    "rank": 32,
+    "rank": 31,
     "name": "MieRo",
     "team_id": 10331139,
     "team_tag": "DK",
     "country": "ru"
+  },
+  {
+    "rank": 32,
+    "name": "Doom"
   },
   {
     "rank": 33,
@@ -203,10 +203,11 @@
     "team_tag": "XG"
   },
   {
-    "rank": 35,
-    "name": "pma",
-    "team_id": 36,
-    "team_tag": "NAVI"
+    "rank": 36,
+    "name": "Ethereal",
+    "team_id": 10251974,
+    "team_tag": "ICxI",
+    "country": "ax"
   },
   {
     "rank": 37,
@@ -228,10 +229,9 @@
   },
   {
     "rank": 40,
-    "name": "Ethereal",
-    "team_id": 10251974,
-    "team_tag": "ICxI",
-    "country": "ax"
+    "name": "pma",
+    "team_id": 36,
+    "team_tag": "NAVI"
   },
   {
     "rank": 41,
@@ -246,103 +246,101 @@
   },
   {
     "rank": 43,
+    "name": "wonderland33",
+    "country": "al"
+  },
+  {
+    "rank": 44,
     "name": "Natsumi",
     "team_id": 2586976,
     "team_tag": "OG"
   },
   {
-    "rank": 44,
+    "rank": 45,
     "name": "No!ob™",
     "country": "lb"
   },
   {
-    "rank": 45,
+    "rank": 46,
     "name": "skiter",
     "team_id": 9467224,
     "team_tag": "Aurora",
     "country": "af"
   },
   {
-    "rank": 46,
+    "rank": 47,
     "name": "anemia"
   },
   {
-    "rank": 47,
-    "name": "wonderland33",
-    "country": "al"
-  },
-  {
     "rank": 48,
-    "name": "BOOM",
-    "team_id": 9338413,
-    "team_tag": "MOUZ",
-    "country": "cz"
-  },
-  {
-    "rank": 49,
-    "name": "Supream^"
-  },
-  {
-    "rank": 49,
-    "name": "Fernans",
-    "team_id": 10251974,
-    "team_tag": "ICxI",
-    "country": "ua"
-  },
-  {
-    "rank": 51,
-    "name": "yyyyyyyy"
-  },
-  {
-    "rank": 52,
-    "name": "Feindaim"
-  },
-  {
-    "rank": 52,
-    "name": "ChodΣX",
-    "country": "rs"
-  },
-  {
-    "rank": 54,
-    "name": "Daxao",
-    "country": "sk"
-  },
-  {
-    "rank": 55,
-    "name": "Serenada",
-    "team_id": 10282730,
-    "team_tag": "ggsel",
-    "country": "af"
-  },
-  {
-    "rank": 56,
-    "name": "antisocial(not gpk)",
-    "country": "af"
-  },
-  {
-    "rank": 57,
     "name": "Immersion",
     "team_id": 55,
     "team_tag": "PR",
     "country": "ru"
   },
   {
-    "rank": 58,
+    "rank": 49,
+    "name": "ChodΣX",
+    "country": "rs"
+  },
+  {
+    "rank": 50,
+    "name": "BOOM",
+    "team_id": 9338413,
+    "team_tag": "MOUZ",
+    "country": "cz"
+  },
+  {
+    "rank": 51,
+    "name": "Supream^"
+  },
+  {
+    "rank": 51,
+    "name": "Fernans",
+    "team_id": 10251974,
+    "team_tag": "ICxI",
+    "country": "ua"
+  },
+  {
+    "rank": 53,
+    "name": "yyyyyyyy"
+  },
+  {
+    "rank": 53,
+    "name": "ssnovv1"
+  },
+  {
+    "rank": 55,
+    "name": "Feindaim"
+  },
+  {
+    "rank": 56,
     "name": "rincyq",
     "country": "ua"
   },
   {
+    "rank": 57,
+    "name": "Daxao",
+    "country": "sk"
+  },
+  {
+    "rank": 58,
+    "name": "Serenada",
+    "team_id": 10282730,
+    "team_tag": "ggsel",
+    "country": "af"
+  },
+  {
     "rank": 59,
-    "name": "Lone Druid"
+    "name": "Шизоид"
   },
   {
     "rank": 60,
-    "name": "423"
+    "name": "Lone Druid"
   },
   {
     "rank": 61,
-    "name": "dream`",
-    "country": "kg"
+    "name": "423"
   },
   {
     "rank": 62,
@@ -362,7 +360,8 @@
   },
   {
     "rank": 65,
-    "name": "ssnovv1"
+    "name": "OneJey ",
+    "country": "by"
   },
   {
     "rank": 66,
@@ -371,143 +370,144 @@
     "team_tag": "LGD"
   },
   {
-    "rank": 66,
-    "name": "Шизоид"
-  },
-  {
-    "rank": 68,
-    "name": "Зюзя"
-  },
-  {
-    "rank": 69,
+    "rank": 67,
     "name": "Timado",
     "country": "ax"
   },
   {
-    "rank": 70,
-    "name": "OneJey ",
-    "country": "by"
-  },
-  {
-    "rank": 71,
+    "rank": 68,
     "name": "нежить",
     "country": "ru"
   },
   {
-    "rank": 72,
+    "rank": 69,
     "name": "Mirage`雨",
     "team_id": 10149530,
     "team_tag": "HU"
   },
   {
-    "rank": 73,
+    "rank": 70,
     "name": "Ari",
     "team_id": 10182357,
     "team_tag": "1win"
   },
   {
-    "rank": 74,
+    "rank": 71,
+    "name": "antisocial(not gpk)",
+    "country": "af"
+  },
+  {
+    "rank": 72,
     "name": "Fayde",
     "team_id": 9964962,
     "team_tag": "GL",
     "country": "us"
   },
   {
-    "rank": 75,
+    "rank": 73,
     "name": "chunga",
     "country": "ru"
   },
   {
-    "rank": 76,
-    "name": "squad1x"
-  },
-  {
-    "rank": 77,
-    "name": "gpk~",
-    "country": "af"
-  },
-  {
-    "rank": 78,
+    "rank": 74,
     "name": "Larl",
     "team_id": 7119388,
     "team_tag": "TSpirit",
     "country": "af"
   },
   {
-    "rank": 78,
+    "rank": 74,
     "name": "Hellscream",
     "country": "by"
   },
   {
-    "rank": 80,
+    "rank": 76,
     "name": "Shad",
     "country": "nl"
   },
   {
-    "rank": 81,
+    "rank": 77,
+    "name": "nattynarwhal_",
+    "country": "ru"
+  },
+  {
+    "rank": 78,
     "name": "Save-",
     "team_id": 10331139,
     "team_tag": "DK",
     "country": "md"
   },
   {
-    "rank": 82,
+    "rank": 79,
     "name": "Ame",
     "team_id": 8261500,
     "team_tag": "XG"
   },
   {
-    "rank": 83,
-    "name": "спортик",
-    "country": "by"
+    "rank": 80,
+    "name": "Зюзя"
   },
   {
-    "rank": 84,
+    "rank": 81,
     "name": "emptiness死",
     "team_id": 10212329,
     "team_tag": "",
     "country": "kz"
   },
   {
-    "rank": 85,
-    "name": "nattynarwhal_",
-    "country": "ru"
+    "rank": 82,
+    "name": "squad1x"
   },
   {
-    "rank": 86,
+    "rank": 83,
     "name": "bb3px",
     "team_id": 10282069,
     "team_tag": "CyberHero",
     "country": "ru"
   },
   {
-    "rank": 87,
-    "name": "zeal",
-    "team_id": 8261500,
-    "team_tag": "XG"
-  },
-  {
-    "rank": 88,
+    "rank": 84,
     "name": "Yuma",
     "team_id": 9964962,
     "team_tag": "GL",
     "country": "de"
   },
   {
-    "rank": 89,
+    "rank": 85,
+    "name": "спортик",
+    "country": "by"
+  },
+  {
+    "rank": 86,
+    "name": "dream`",
+    "country": "kg"
+  },
+  {
+    "rank": 87,
     "name": "No[o]ne-",
     "team_id": 9824702,
     "team_tag": "PV",
     "country": "af"
   },
   {
-    "rank": 90,
+    "rank": 88,
+    "name": "zeal",
+    "team_id": 8261500,
+    "team_tag": "XG"
+  },
+  {
+    "rank": 89,
     "name": "takizawa-",
     "country": "ru"
   },
   {
-    "rank": 90,
+    "rank": 89,
     "name": "saillyn"
+  },
+  {
+    "rank": 89,
+    "name": "gpk~",
+    "country": "af"
   },
   {
     "rank": 92,
@@ -529,259 +529,259 @@
   },
   {
     "rank": 95,
-    "name": "yamich",
-    "country": "ru"
-  },
-  {
-    "rank": 96,
-    "name": "Malik",
-    "country": "kz"
-  },
-  {
-    "rank": 97,
     "name": "Aq",
     "team_id": 8021080,
     "team_tag": ""
   },
   {
+    "rank": 96,
+    "name": "yamich",
+    "country": "ru"
+  },
+  {
+    "rank": 97,
+    "name": "Malik",
+    "country": "kz"
+  },
+  {
     "rank": 98,
+    "name": "Stojkov",
+    "country": "mk"
+  },
+  {
+    "rank": 99,
     "name": "everlastingHaru",
     "team_id": 9928636,
     "team_tag": "LYNX",
     "country": "af"
   },
   {
-    "rank": 99,
+    "rank": 100,
+    "name": "fortniteMan",
+    "country": "ua"
+  },
+  {
+    "rank": 101,
     "name": "m1CKe",
     "team_id": 2163,
     "team_tag": "Liquid",
     "country": "se"
   },
   {
-    "rank": 100,
+    "rank": 102,
     "name": "호랑이",
     "country": "cn"
   },
   {
-    "rank": 100,
+    "rank": 102,
     "name": "ponlo",
     "team_id": 10341062,
     "team_tag": "V",
     "country": "sg"
   },
   {
-    "rank": 102,
+    "rank": 104,
     "name": "Nande",
     "country": "af"
   },
   {
-    "rank": 103,
+    "rank": 105,
     "name": "7jesu"
   },
   {
-    "rank": 104,
+    "rank": 106,
     "name": "skem",
     "team_id": 2586976,
     "team_tag": "OG",
     "country": "as"
   },
   {
-    "rank": 105,
-    "name": "fortniteMan",
-    "country": "ua"
+    "rank": 107,
+    "name": "Covisnine"
   },
   {
-    "rank": 106,
+    "rank": 108,
     "name": "kiyotaka"
   },
   {
-    "rank": 107,
+    "rank": 109,
     "name": "JANTER",
     "country": "af"
   },
   {
-    "rank": 108,
+    "rank": 110,
     "name": "MidOne",
     "country": "my"
   },
   {
-    "rank": 109,
-    "name": "Emo",
-    "team_id": 9351740,
-    "team_tag": "YB"
-  },
-  {
-    "rank": 110,
+    "rank": 111,
     "name": "Ekki",
     "country": "gb"
   },
   {
-    "rank": 111,
+    "rank": 112,
     "name": "kreker",
     "team_id": 9928636,
     "team_tag": "LYNX",
     "country": "ua"
   },
   {
-    "rank": 112,
+    "rank": 113,
+    "name": "Emo",
+    "team_id": 9351740,
+    "team_tag": "YB"
+  },
+  {
+    "rank": 114,
     "name": "laise"
   },
   {
-    "rank": 113,
+    "rank": 115,
     "name": "shigetsu",
     "country": "ua"
   },
   {
-    "rank": 114,
+    "rank": 116,
     "name": "Katsura",
     "team_id": 10096172,
     "team_tag": ""
   },
   {
-    "rank": 114,
+    "rank": 116,
     "name": "Jhocam",
     "team_id": 9691969,
     "team_tag": "NMSS"
   },
   {
-    "rank": 116,
-    "name": "Philanthropic penguin",
-    "team_id": 2230029,
-    "team_tag": "B.G",
-    "country": "lb"
-  },
-  {
-    "rank": 117,
+    "rank": 118,
     "name": "xNova",
     "team_id": 10348482,
     "team_tag": "RISE",
     "country": "is"
   },
   {
-    "rank": 118,
+    "rank": 119,
     "name": "Вафлёр"
   },
   {
-    "rank": 119,
+    "rank": 120,
     "name": "Stormstormer",
     "team_id": 7482494,
     "team_tag": "LFT2"
   },
   {
-    "rank": 119,
+    "rank": 120,
     "name": "ww_zayac",
     "country": "kg"
   },
   {
-    "rank": 121,
+    "rank": 122,
     "name": "Q"
   },
   {
-    "rank": 122,
+    "rank": 123,
     "name": "TIMS",
     "team_id": 10348482,
     "team_tag": "RISE",
     "country": "af"
   },
   {
-    "rank": 123,
+    "rank": 124,
     "name": "Stoic"
   },
   {
-    "rank": 124,
+    "rank": 125,
     "name": "Darklord,,`",
     "team_id": 9895247,
     "team_tag": "RE",
     "country": "ua"
   },
   {
-    "rank": 125,
+    "rank": 126,
     "name": "miyaoo"
   },
   {
-    "rank": 126,
+    "rank": 127,
     "name": "meLes",
     "country": "ru"
   },
   {
-    "rank": 127,
+    "rank": 128,
     "name": "mrls",
     "country": "fi"
   },
   {
-    "rank": 128,
+    "rank": 129,
     "name": "Xibbe",
     "country": "se"
   },
   {
-    "rank": 128,
+    "rank": 129,
     "name": "BAXA",
     "country": "kz"
   },
   {
-    "rank": 130,
+    "rank": 131,
     "name": " Foxking",
     "country": "ru"
   },
   {
-    "rank": 131,
+    "rank": 132,
+    "name": "Xakoda"
+  },
+  {
+    "rank": 133,
     "name": "?",
     "country": "ao"
   },
   {
-    "rank": 132,
+    "rank": 134,
+    "name": "Philanthropic penguin",
+    "team_id": 2230029,
+    "team_tag": "B.G",
+    "country": "lb"
+  },
+  {
+    "rank": 135,
     "name": "GodKid (J)",
     "country": "mk"
   },
   {
-    "rank": 133,
+    "rank": 135,
+    "name": "dualrazee",
+    "country": "ua"
+  },
+  {
+    "rank": 137,
     "name": "Время в никуда ",
     "country": "ru"
   },
   {
-    "rank": 134,
+    "rank": 138,
     "name": "Malin",
     "country": "by"
   },
   {
-    "rank": 135,
+    "rank": 139,
     "name": "alberkaaa",
     "team_id": 55,
     "team_tag": "PR",
     "country": "ru"
   },
   {
-    "rank": 135,
+    "rank": 139,
     "name": "Boxi",
     "team_id": 2163,
     "team_tag": "Liquid"
   },
   {
-    "rank": 137,
-    "name": "stat3r",
-    "country": "ru"
-  },
-  {
-    "rank": 137,
-    "name": "dualrazee",
-    "country": "ua"
-  },
-  {
-    "rank": 137,
+    "rank": 141,
     "name": "shaker mid afk"
   },
   {
-    "rank": 140,
+    "rank": 142,
     "name": "ICEONMYNECK",
     "country": "ax"
-  },
-  {
-    "rank": 141,
-    "name": "Discipline"
-  },
-  {
-    "rank": 142,
-    "name": "Xakoda"
   },
   {
     "rank": 143,
@@ -792,7 +792,7 @@
   },
   {
     "rank": 144,
-    "name": "Covisnine"
+    "name": "Discipline"
   },
   {
     "rank": 145,
@@ -806,10 +806,10 @@
   },
   {
     "rank": 147,
-    "name": " chipikao",
-    "team_id": 10101793,
-    "team_tag": "BALU",
-    "country": "ua"
+    "name": "Till The End",
+    "team_id": 55,
+    "team_tag": "PR",
+    "country": "af"
   },
   {
     "rank": 148,
@@ -824,759 +824,756 @@
   },
   {
     "rank": 150,
-    "name": "mika"
+    "name": " chipikao",
+    "team_id": 10101793,
+    "team_tag": "BALU",
+    "country": "ua"
   },
   {
     "rank": 151,
+    "name": "aik",
+    "country": "af"
+  },
+  {
+    "rank": 152,
     "name": "lowskill",
     "team_id": 9104653,
     "team_tag": "",
     "country": "hu"
   },
   {
-    "rank": 152,
+    "rank": 153,
     "name": "Aidar"
   },
   {
-    "rank": 153,
-    "name": "Till The End",
-    "team_id": 55,
-    "team_tag": "PR",
-    "country": "af"
-  },
-  {
     "rank": 154,
-    "name": "Elmisho"
+    "name": "test&practice"
   },
   {
     "rank": 155,
+    "name": "stat3r",
+    "country": "ru"
+  },
+  {
+    "rank": 155,
+    "name": "Elmisho"
+  },
+  {
+    "rank": 157,
     "name": "Yayo",
     "country": "by"
   },
   {
-    "rank": 156,
+    "rank": 158,
     "name": "jikroy",
     "country": "af"
   },
   {
-    "rank": 157,
-    "name": "aik",
-    "country": "af"
+    "rank": 159,
+    "name": "Kidaro",
+    "country": "ua"
   },
   {
-    "rank": 158,
+    "rank": 160,
     "name": "STYLEEEEEEEEEEEEEEEEEEEEEEEE",
     "country": "af"
   },
   {
-    "rank": 159,
+    "rank": 160,
+    "name": "mika"
+  },
+  {
+    "rank": 162,
     "name": "v1olent–",
     "team_id": 9928636,
     "team_tag": "LYNX",
     "country": "kz"
   },
   {
-    "rank": 160,
-    "name": "test&practice"
-  },
-  {
-    "rank": 161,
+    "rank": 163,
     "name": "Kiseki`",
     "team_id": 9948367,
     "team_tag": "TSA",
     "country": "af"
   },
   {
-    "rank": 162,
+    "rank": 164,
+    "name": "Nyx",
+    "country": "az"
+  },
+  {
+    "rank": 165,
+    "name": "cutie",
+    "country": "ru"
+  },
+  {
+    "rank": 165,
     "name": "Yang",
     "team_id": 10007878,
     "team_tag": "",
     "country": "cn"
   },
   {
-    "rank": 163,
-    "name": "yaiX",
-    "team_id": 9704788,
-    "team_tag": "afk",
-    "country": "af"
-  },
-  {
-    "rank": 164,
-    "name": "блатной",
-    "country": "kh"
-  },
-  {
-    "rank": 165,
+    "rank": 167,
     "name": "whoischunga"
   },
   {
-    "rank": 166,
-    "name": "Danial",
-    "country": "kz"
-  },
-  {
-    "rank": 166,
+    "rank": 168,
     "name": "htiviy_vladik",
     "team_id": 9928636,
     "team_tag": "LYNX",
     "country": "ua"
   },
   {
-    "rank": 166,
+    "rank": 168,
     "name": "hairo~~",
     "country": "by"
   },
   {
-    "rank": 169,
-    "name": "Nyx",
-    "country": "az"
+    "rank": 170,
+    "name": "nesfeer",
+    "country": "ru"
   },
   {
-    "rank": 170,
+    "rank": 171,
+    "name": "Danial",
+    "country": "kz"
+  },
+  {
+    "rank": 172,
     "name": "naive-",
     "team_id": 10149530,
     "team_tag": "HU",
     "country": "kz"
   },
   {
-    "rank": 171,
+    "rank": 173,
+    "name": "блатной",
+    "country": "kh"
+  },
+  {
+    "rank": 173,
     "name": "payk",
     "country": "pe"
   },
   {
-    "rank": 171,
+    "rank": 173,
     "name": "conjure.x",
     "country": "kz"
   },
   {
-    "rank": 173,
+    "rank": 176,
     "name": "lantana",
     "team_id": 8844150,
     "team_tag": "",
     "country": "ua"
   },
   {
-    "rank": 174,
+    "rank": 177,
     "name": "zipzap",
     "country": "mk"
   },
   {
-    "rank": 175,
-    "name": "Smiling Knight",
-    "country": "by"
+    "rank": 178,
+    "name": "yaiX",
+    "team_id": 9704788,
+    "team_tag": "afk",
+    "country": "af"
   },
   {
-    "rank": 176,
+    "rank": 179,
     "name": "salamat1"
   },
   {
-    "rank": 177,
+    "rank": 180,
     "name": "Legend",
     "country": "ua"
   },
   {
-    "rank": 178,
+    "rank": 181,
     "name": "tOfu",
     "team_id": 2163,
     "team_tag": "Liquid",
     "country": "de"
   },
   {
-    "rank": 178,
+    "rank": 181,
     "name": "321"
   },
   {
-    "rank": 180,
+    "rank": 183,
     "name": "YaGood",
     "team_id": 10381551,
     "team_tag": "LFT3"
   },
   {
-    "rank": 181,
+    "rank": 184,
     "name": "QuantumLeap"
   },
   {
-    "rank": 182,
-    "name": "nesfeer",
-    "country": "ru"
-  },
-  {
-    "rank": 183,
+    "rank": 185,
     "name": "disorder"
   },
   {
-    "rank": 184,
-    "name": "cutie",
-    "country": "ru"
-  },
-  {
-    "rank": 185,
+    "rank": 186,
     "name": "Lorian",
     "country": "ru"
   },
   {
-    "rank": 186,
-    "name": "Kidaro",
-    "country": "ua"
+    "rank": 187,
+    "name": "Dr.bum",
+    "country": "fk"
   },
   {
-    "rank": 187,
+    "rank": 188,
     "name": "selfhate",
     "country": "ru"
   },
   {
-    "rank": 188,
-    "name": "Bat0N"
+    "rank": 189,
+    "name": "Smiling Knight",
+    "country": "by"
   },
   {
-    "rank": 188,
+    "rank": 190,
     "name": "하나님과의 대화 ",
     "country": "af"
   },
   {
     "rank": 190,
+    "name": "Bat0N"
+  },
+  {
+    "rank": 192,
     "name": "Jing",
     "country": "ph"
   },
   {
-    "rank": 191,
+    "rank": 193,
+    "name": "Amano",
+    "team_id": 9766820,
+    "team_tag": "ki"
+  },
+  {
+    "rank": 194,
     "name": "позитивный",
     "country": "af"
   },
   {
-    "rank": 192,
-    "name": "Dr.bum",
-    "country": "fk"
-  },
-  {
-    "rank": 193,
+    "rank": 195,
     "name": "Krish`-",
     "country": "in"
   },
   {
-    "rank": 194,
+    "rank": 196,
     "name": "QBFY",
     "country": "ua"
   },
   {
-    "rank": 195,
-    "name": "Ang3l^",
-    "team_id": 9678463,
-    "team_tag": "EB",
-    "country": "pe"
-  },
-  {
-    "rank": 196,
-    "name": "greedy"
-  },
-  {
     "rank": 197,
-    "name": "niche",
-    "country": "ua"
-  },
-  {
-    "rank": 198,
-    "name": "Psycho"
-  },
-  {
-    "rank": 199,
-    "name": "mode groshev",
-    "country": "pl"
-  },
-  {
-    "rank": 200,
-    "name": "iiшшii",
-    "country": "ax"
-  },
-  {
-    "rank": 200,
-    "name": "VaniLLl",
-    "team_id": 9926978,
-    "team_tag": "LFT",
-    "country": "ru"
-  },
-  {
-    "rank": 200,
-    "name": "Ghost",
-    "team_id": 10348482,
-    "team_tag": "RISE",
-    "country": "my"
-  },
-  {
-    "rank": 203,
-    "name": "H8 ",
-    "country": "mk"
-  },
-  {
-    "rank": 204,
-    "name": "Tsukimoto"
-  },
-  {
-    "rank": 204,
-    "name": "Ankou ♡"
-  },
-  {
-    "rank": 206,
-    "name": "Koma`"
-  },
-  {
-    "rank": 207,
-    "name": "123"
-  },
-  {
-    "rank": 208,
-    "name": "Gothic-",
-    "team_id": 10164236,
-    "team_tag": "PC",
-    "country": "aw"
-  },
-  {
-    "rank": 209,
-    "name": "чарон бейби",
-    "team_id": 8562824,
-    "team_tag": "Refresh",
-    "country": "af"
-  },
-  {
-    "rank": 210,
-    "name": "Wanetise",
-    "country": "ru"
-  },
-  {
-    "rank": 211,
-    "name": "Tobi",
-    "country": "at"
-  },
-  {
-    "rank": 212,
-    "name": "bsK-",
-    "country": "pe"
-  },
-  {
-    "rank": 213,
-    "name": "Jy"
-  },
-  {
-    "rank": 214,
-    "name": "y`",
-    "team_id": 9640842,
-    "team_tag": "TT",
-    "country": "cn"
-  },
-  {
-    "rank": 214,
-    "name": "Quinn",
-    "team_id": 10163791,
-    "team_tag": "NA"
-  },
-  {
-    "rank": 216,
-    "name": "illusion"
-  },
-  {
-    "rank": 217,
-    "name": "Firesorya",
-    "team_id": 5251009,
-    "team_tag": "",
-    "country": "ru"
-  },
-  {
-    "rank": 218,
-    "name": "zarich ",
-    "country": "af"
-  },
-  {
-    "rank": 219,
-    "name": "Riddys",
-    "team_id": 36,
-    "team_tag": "NAVI",
-    "country": "bw"
-  },
-  {
-    "rank": 220,
-    "name": "Flokk1n"
-  },
-  {
-    "rank": 221,
-    "name": "w33",
-    "country": "ro"
-  },
-  {
-    "rank": 221,
-    "name": "BoBoKa",
-    "team_id": 10007878,
-    "team_tag": "",
-    "country": "cn"
-  },
-  {
-    "rank": 223,
-    "name": "Mikey"
-  },
-  {
-    "rank": 224,
-    "name": "syu"
-  },
-  {
-    "rank": 225,
-    "name": "Just_idc",
-    "team_id": 8998395,
-    "team_tag": "XD",
-    "country": "ru"
-  },
-  {
-    "rank": 225,
-    "name": "33",
-    "team_id": 10182357,
-    "team_tag": "1win",
-    "country": "il"
-  },
-  {
-    "rank": 225,
-    "name": "Topson",
-    "country": "fi"
-  },
-  {
-    "rank": 228,
-    "name": "Qojqva",
-    "country": "de"
-  },
-  {
-    "rank": 229,
-    "name": "tv/otakerdota",
-    "team_id": 7356807,
-    "team_tag": "lft",
-    "country": "ru"
-  },
-  {
-    "rank": 230,
-    "name": "影",
-    "country": "al"
-  },
-  {
-    "rank": 231,
-    "name": "Corrupted"
-  },
-  {
-    "rank": 232,
-    "name": "OTTO"
-  },
-  {
-    "rank": 233,
-    "name": "t.me/Sensibility322",
-    "country": "ru"
-  },
-  {
-    "rank": 233,
-    "name": "AtoMic",
-    "country": "ru"
-  },
-  {
-    "rank": 235,
-    "name": "G.T.I",
-    "team_id": 9956757,
-    "team_tag": "LFT",
-    "country": "tr"
-  },
-  {
-    "rank": 236,
-    "name": "Abomination"
-  },
-  {
-    "rank": 237,
-    "name": "W1sh-",
-    "country": "ge"
-  },
-  {
-    "rank": 238,
-    "name": "mvnem",
-    "country": "ax"
-  },
-  {
-    "rank": 239,
-    "name": "Shinoice"
-  },
-  {
-    "rank": 240,
-    "name": "zzq",
-    "team_id": 5017210,
-    "team_tag": "Resilience"
-  },
-  {
-    "rank": 241,
-    "name": "wota2",
-    "team_id": 10150434,
-    "team_tag": "Dire",
-    "country": "id"
-  },
-  {
-    "rank": 241,
-    "name": "Rench~"
-  },
-  {
-    "rank": 243,
-    "name": "yukiro",
-    "team_id": 10382210,
-    "team_tag": "iam",
-    "country": "ru"
-  },
-  {
-    "rank": 244,
-    "name": "Aidar",
-    "team_id": 10186951,
-    "team_tag": "TSA"
-  },
-  {
-    "rank": 245,
-    "name": "hardworking kind and sexy"
-  },
-  {
-    "rank": 245,
-    "name": "AFGANISTAN",
-    "team_id": 9790888,
-    "team_tag": "BV"
-  },
-  {
-    "rank": 247,
-    "name": "Q",
-    "team_id": 10242397,
-    "team_tag": "Xipto",
-    "country": "th"
-  },
-  {
-    "rank": 248,
-    "name": "Se",
-    "country": "mn"
-  },
-  {
-    "rank": 249,
     "name": "无限",
     "team_id": 10007878,
     "team_tag": "",
     "country": "cn"
   },
   {
+    "rank": 197,
+    "name": "greedy"
+  },
+  {
+    "rank": 199,
+    "name": "niche",
+    "country": "ua"
+  },
+  {
+    "rank": 199,
+    "name": "Ang3l^",
+    "team_id": 9678463,
+    "team_tag": "EB",
+    "country": "pe"
+  },
+  {
+    "rank": 201,
+    "name": "Psycho"
+  },
+  {
+    "rank": 201,
+    "name": "чарон бейби",
+    "team_id": 8562824,
+    "team_tag": "Refresh",
+    "country": "af"
+  },
+  {
+    "rank": 203,
+    "name": "mode groshev",
+    "country": "pl"
+  },
+  {
+    "rank": 204,
+    "name": "Ghost",
+    "team_id": 10348482,
+    "team_tag": "RISE",
+    "country": "my"
+  },
+  {
+    "rank": 204,
+    "name": "iiшшii",
+    "country": "ax"
+  },
+  {
+    "rank": 204,
+    "name": "VaniLLl",
+    "team_id": 9926978,
+    "team_tag": "LFT",
+    "country": "ru"
+  },
+  {
+    "rank": 207,
+    "name": "H8 ",
+    "country": "mk"
+  },
+  {
+    "rank": 208,
+    "name": "Tsukimoto"
+  },
+  {
+    "rank": 208,
+    "name": "Ankou ♡"
+  },
+  {
+    "rank": 210,
+    "name": "123"
+  },
+  {
+    "rank": 211,
+    "name": "Gothic-",
+    "team_id": 10164236,
+    "team_tag": "PC",
+    "country": "aw"
+  },
+  {
+    "rank": 212,
+    "name": "Wanetise",
+    "country": "ru"
+  },
+  {
+    "rank": 213,
+    "name": "Tobi",
+    "country": "at"
+  },
+  {
+    "rank": 214,
+    "name": "Mikey"
+  },
+  {
+    "rank": 215,
+    "name": "bsK-",
+    "country": "pe"
+  },
+  {
+    "rank": 216,
+    "name": "Flokk1n"
+  },
+  {
+    "rank": 217,
+    "name": "Jy"
+  },
+  {
+    "rank": 218,
+    "name": "y`",
+    "team_id": 9640842,
+    "team_tag": "TT",
+    "country": "cn"
+  },
+  {
+    "rank": 218,
+    "name": "Quinn",
+    "team_id": 10163791,
+    "team_tag": "NA"
+  },
+  {
+    "rank": 220,
+    "name": "Koma`"
+  },
+  {
+    "rank": 221,
+    "name": "Riddys",
+    "team_id": 36,
+    "team_tag": "NAVI",
+    "country": "bw"
+  },
+  {
+    "rank": 221,
+    "name": "illusion"
+  },
+  {
+    "rank": 223,
+    "name": "Firesorya",
+    "team_id": 5251009,
+    "team_tag": "",
+    "country": "ru"
+  },
+  {
+    "rank": 224,
+    "name": "zarich ",
+    "country": "af"
+  },
+  {
+    "rank": 225,
+    "name": "tv/otakerdota",
+    "team_id": 7356807,
+    "team_tag": "lft",
+    "country": "ru"
+  },
+  {
+    "rank": 226,
+    "name": "BoBoKa",
+    "team_id": 10007878,
+    "team_tag": "",
+    "country": "cn"
+  },
+  {
+    "rank": 227,
+    "name": "Abomination"
+  },
+  {
+    "rank": 227,
+    "name": "Topson",
+    "country": "fi"
+  },
+  {
+    "rank": 227,
+    "name": "syu"
+  },
+  {
+    "rank": 230,
+    "name": "33",
+    "team_id": 10182357,
+    "team_tag": "1win",
+    "country": "il"
+  },
+  {
+    "rank": 231,
+    "name": "Qojqva",
+    "country": "de"
+  },
+  {
+    "rank": 232,
+    "name": "mvnem",
+    "country": "ax"
+  },
+  {
+    "rank": 233,
+    "name": "Shinoice"
+  },
+  {
+    "rank": 234,
+    "name": "Corrupted"
+  },
+  {
+    "rank": 235,
+    "name": "w33",
+    "country": "ro"
+  },
+  {
+    "rank": 235,
+    "name": "Rench~"
+  },
+  {
+    "rank": 237,
+    "name": "t.me/Sensibility322",
+    "country": "ru"
+  },
+  {
+    "rank": 237,
+    "name": "AtoMic",
+    "country": "ru"
+  },
+  {
+    "rank": 237,
+    "name": "OTTO"
+  },
+  {
+    "rank": 240,
+    "name": "G.T.I",
+    "team_id": 9956757,
+    "team_tag": "LFT",
+    "country": "tr"
+  },
+  {
+    "rank": 241,
+    "name": "W1sh-",
+    "country": "ge"
+  },
+  {
+    "rank": 242,
+    "name": "Just_idc",
+    "team_id": 8998395,
+    "team_tag": "XD",
+    "country": "ru"
+  },
+  {
+    "rank": 243,
+    "name": "zzq",
+    "team_id": 5017210,
+    "team_tag": "Resilience"
+  },
+  {
+    "rank": 244,
+    "name": "wota2",
+    "team_id": 10150434,
+    "team_tag": "Dire",
+    "country": "id"
+  },
+  {
+    "rank": 245,
+    "name": "yukiro",
+    "team_id": 10382210,
+    "team_tag": "iam",
+    "country": "ru"
+  },
+  {
+    "rank": 246,
+    "name": "Q",
+    "team_id": 10242397,
+    "team_tag": "Xipto",
+    "country": "th"
+  },
+  {
+    "rank": 247,
+    "name": "Aidar",
+    "team_id": 10186951,
+    "team_tag": "TSA"
+  },
+  {
+    "rank": 248,
+    "name": "hardworking kind and sexy"
+  },
+  {
+    "rank": 249,
+    "name": "影",
+    "country": "al"
+  },
+  {
     "rank": 250,
-    "name": "疯狂的"
+    "name": "Se",
+    "country": "mn"
   },
   {
     "rank": 251,
+    "name": "homo sapiens",
+    "country": "ru"
+  },
+  {
+    "rank": 252,
+    "name": "tony"
+  },
+  {
+    "rank": 253,
     "name": "MoOz",
     "team_id": 10020555,
     "team_tag": "PlayTime"
   },
   {
-    "rank": 252,
+    "rank": 254,
     "name": "R3.mem8er",
     "country": "af"
   },
   {
-    "rank": 253,
+    "rank": 255,
     "name": "Ego",
     "country": "af"
   },
   {
-    "rank": 253,
+    "rank": 255,
     "name": "11"
   },
   {
     "rank": 255,
-    "name": "slimeyao",
-    "country": "ru"
+    "name": "AFGANISTAN",
+    "team_id": 9790888,
+    "team_tag": "BV"
   },
   {
-    "rank": 256,
+    "rank": 258,
     "name": "tv/xenon_dota"
   },
   {
-    "rank": 257,
-    "name": "xannyy",
-    "country": "al"
+    "rank": 259,
+    "name": "疯狂的"
   },
   {
-    "rank": 257,
-    "name": "PERDAN4IK"
-  },
-  {
-    "rank": 257,
+    "rank": 260,
     "name": "zavjza"
   },
   {
     "rank": 260,
+    "name": "xannyy",
+    "country": "al"
+  },
+  {
+    "rank": 262,
     "name": "залупа свиная"
   },
   {
-    "rank": 261,
+    "rank": 263,
     "name": "Belony丶",
     "country": "ua"
   },
   {
-    "rank": 262,
-    "name": "m1ks'",
-    "team_id": 10232184,
-    "team_tag": "lft4",
-    "country": "ru"
-  },
-  {
-    "rank": 263,
-    "name": "HyPn0daNc3r",
-    "country": "by"
-  },
-  {
     "rank": 264,
-    "name": "-Slayer",
-    "country": "af"
+    "name": "PERDAN4IK"
   },
   {
     "rank": 265,
-    "name": "Kotana",
-    "country": "ua"
-  },
-  {
-    "rank": 266,
-    "name": "Supremacy"
-  },
-  {
-    "rank": 267,
-    "name": "REAL 123 GUY",
-    "country": "ru"
-  },
-  {
-    "rank": 268,
-    "name": "Kamin`"
-  },
-  {
-    "rank": 269,
-    "name": "homo sapiens",
-    "country": "ru"
-  },
-  {
-    "rank": 270,
-    "name": "B3SHA",
-    "country": "ua"
-  },
-  {
-    "rank": 270,
-    "name": "Nagato",
-    "country": "ax"
-  },
-  {
-    "rank": 272,
     "name": "Rain",
     "team_id": 2576071,
     "team_tag": "YeS",
     "country": "af"
   },
   {
-    "rank": 272,
-    "name": "BEEBIE",
-    "country": "la"
+    "rank": 265,
+    "name": "HyPn0daNc3r",
+    "country": "by"
   },
   {
-    "rank": 274,
+    "rank": 267,
     "name": "SLATEM$",
     "team_id": 10020555,
     "team_tag": "PlayTime",
     "country": "pe"
   },
   {
-    "rank": 274,
-    "name": "DEATH PENALTY",
-    "country": "ua"
-  },
-  {
-    "rank": 276,
-    "name": "SunshineRR",
-    "country": "ru"
-  },
-  {
-    "rank": 277,
-    "name": "Stormy",
-    "country": "ge"
-  },
-  {
-    "rank": 278,
-    "name": "fendiglock",
-    "country": "be"
-  },
-  {
-    "rank": 279,
-    "name": "asdekor_r",
-    "team_id": 10225542,
-    "team_tag": "DNSTY"
-  },
-  {
-    "rank": 280,
-    "name": "Moonlight",
-    "country": "au"
-  },
-  {
-    "rank": 281,
-    "name": "qute",
-    "team_id": 10164236,
-    "team_tag": "PC",
-    "country": "ua"
-  },
-  {
-    "rank": 282,
-    "name": "1",
-    "country": "af"
-  },
-  {
-    "rank": 283,
-    "name": "LenS"
-  },
-  {
-    "rank": 283,
+    "rank": 268,
     "name": "23savage",
     "team_id": 10242397,
     "team_tag": "Xipto",
     "country": "th"
   },
   {
-    "rank": 285,
-    "name": "Yuuichi"
+    "rank": 269,
+    "name": "slimeyao",
+    "country": "ru"
   },
   {
-    "rank": 285,
-    "name": ")("
+    "rank": 270,
+    "name": "Supremacy"
   },
   {
-    "rank": 287,
-    "name": "Apophis",
+    "rank": 271,
+    "name": "REAL 123 GUY",
+    "country": "ru"
+  },
+  {
+    "rank": 272,
+    "name": "Kamin`"
+  },
+  {
+    "rank": 273,
+    "name": "-Slayer",
     "country": "af"
   },
   {
-    "rank": 288,
+    "rank": 274,
+    "name": "qute",
+    "team_id": 10164236,
+    "team_tag": "PC",
+    "country": "ua"
+  },
+  {
+    "rank": 275,
+    "name": "Nagato",
+    "country": "ax"
+  },
+  {
+    "rank": 275,
+    "name": "B3SHA",
+    "country": "ua"
+  },
+  {
+    "rank": 275,
+    "name": "m1ks'",
+    "team_id": 10232184,
+    "team_tag": "lft4",
+    "country": "ru"
+  },
+  {
+    "rank": 278,
+    "name": "vvj7",
+    "country": "af"
+  },
+  {
+    "rank": 279,
+    "name": "DEATH PENALTY",
+    "country": "ua"
+  },
+  {
+    "rank": 280,
+    "name": "SunshineRR",
+    "country": "ru"
+  },
+  {
+    "rank": 281,
     "name": "Copy",
     "team_id": 9895247,
     "team_tag": "RE",
     "country": "de"
   },
   {
-    "rank": 288,
-    "name": "lol",
-    "country": "ax"
+    "rank": 282,
+    "name": "Stormy",
+    "country": "ge"
   },
   {
-    "rank": 290,
-    "name": "pandaGod",
+    "rank": 283,
+    "name": "@extra"
+  },
+  {
+    "rank": 284,
+    "name": "fendiglock",
+    "country": "be"
+  },
+  {
+    "rank": 285,
+    "name": "asdekor_r",
+    "team_id": 10225542,
+    "team_tag": "DNSTY"
+  },
+  {
+    "rank": 286,
+    "name": "Moonlight",
+    "country": "au"
+  },
+  {
+    "rank": 287,
+    "name": "BEEBIE",
+    "country": "la"
+  },
+  {
+    "rank": 288,
+    "name": "LenS"
+  },
+  {
+    "rank": 289,
+    "name": "Yuuichi"
+  },
+  {
+    "rank": 289,
+    "name": ")("
+  },
+  {
+    "rank": 291,
+    "name": "Burmalda",
     "country": "ua"
   },
   {
     "rank": 291,
-    "name": "3ewas",
-    "country": "ax"
-  },
-  {
-    "rank": 292,
-    "name": "elmo^^",
-    "team_id": 10149530,
-    "team_tag": "HU"
+    "name": "Apophis",
+    "country": "af"
   },
   {
     "rank": 293,
-    "name": "isuyamug",
-    "country": "bi"
+    "name": "type_0"
   },
   {
     "rank": 294,
@@ -1586,41 +1583,42 @@
   },
   {
     "rank": 295,
-    "name": "4/5"
-  },
-  {
-    "rank": 295,
     "name": "BOOST LEGION C"
   },
   {
-    "rank": 297,
+    "rank": 296,
     "name": "kidnapping",
     "country": "ru"
   },
   {
-    "rank": 297,
+    "rank": 296,
     "name": "tv/maloydotos",
     "team_id": 9374340,
     "team_tag": "twitch",
     "country": "de"
   },
   {
-    "rank": 299,
+    "rank": 298,
     "name": "aloegarten"
   },
   {
-    "rank": 300,
+    "rank": 299,
     "name": "Junior.kobe"
   },
   {
-    "rank": 301,
+    "rank": 300,
     "name": "Clackson",
     "country": "ru"
   },
   {
-    "rank": 302,
+    "rank": 301,
     "name": "4dr <3 Déia",
     "country": "br"
+  },
+  {
+    "rank": 301,
+    "name": "pandaGod",
+    "country": "ua"
   },
   {
     "rank": 303,
@@ -1628,7 +1626,15 @@
   },
   {
     "rank": 303,
-    "name": "@extra"
+    "name": " expectant",
+    "team_id": 6767142,
+    "team_tag": ".",
+    "country": "al"
+  },
+  {
+    "rank": 305,
+    "name": "3ewas",
+    "country": "ax"
   },
   {
     "rank": 305,
@@ -1638,196 +1644,188 @@
     "country": "ax"
   },
   {
-    "rank": 306,
+    "rank": 307,
+    "name": "planet"
+  },
+  {
+    "rank": 307,
     "name": "genadiy bukin",
     "country": "af"
   },
   {
-    "rank": 307,
+    "rank": 309,
     "name": "NARMAN",
     "team_id": 9691969,
     "team_tag": "NMSS",
     "country": "af"
   },
   {
-    "rank": 308,
+    "rank": 309,
+    "name": "unera",
+    "country": "pk"
+  },
+  {
+    "rank": 311,
+    "name": "guilty",
+    "country": "al"
+  },
+  {
+    "rank": 312,
+    "name": "RJB"
+  },
+  {
+    "rank": 313,
     "name": "reibl",
     "country": "as"
   },
   {
-    "rank": 309,
-    "name": "quiscon",
-    "country": "af"
-  },
-  {
-    "rank": 309,
+    "rank": 314,
     "name": "Юрец",
     "country": "ax"
   },
   {
-    "rank": 311,
-    "name": "tired of ups and downs"
+    "rank": 315,
+    "name": "isuyamug",
+    "country": "bi"
   },
   {
-    "rank": 312,
+    "rank": 316,
     "name": "WoE",
     "team_id": 10282069,
     "team_tag": "CyberHero",
     "country": "ru"
   },
   {
-    "rank": 313,
+    "rank": 317,
     "name": "byun"
   },
   {
-    "rank": 314,
-    "name": "Ahsan",
-    "country": "pk"
-  },
-  {
-    "rank": 315,
+    "rank": 318,
     "name": "Yopaj-"
   },
   {
-    "rank": 316,
-    "name": "type_0"
-  },
-  {
-    "rank": 316,
-    "name": "Azor Ahai"
-  },
-  {
     "rank": 318,
-    "name": "BOSS"
-  },
-  {
-    "rank": 319,
-    "name": "kolyakaban68^2"
+    "name": "1",
+    "country": "af"
   },
   {
     "rank": 320,
-    "name": "serpent2k",
-    "country": "af"
-  },
-  {
-    "rank": 321,
-    "name": "viraim"
-  },
-  {
-    "rank": 321,
-    "name": "memorybankss",
-    "country": "af"
-  },
-  {
-    "rank": 323,
-    "name": "Umind"
-  },
-  {
-    "rank": 323,
-    "name": "."
-  },
-  {
-    "rank": 323,
-    "name": "Pyw",
-    "country": "cn"
-  },
-  {
-    "rank": 323,
-    "name": "THUGGER"
-  },
-  {
-    "rank": 323,
-    "name": "EndoKardo",
-    "country": "ru"
-  },
-  {
-    "rank": 328,
-    "name": "Ceb",
-    "country": "lb"
-  },
-  {
-    "rank": 328,
     "name": "Hyuga",
     "team_id": 10251974,
     "team_tag": "ICxI"
   },
   {
-    "rank": 330,
+    "rank": 321,
+    "name": "Azor Ahai"
+  },
+  {
+    "rank": 322,
+    "name": "BOSS"
+  },
+  {
+    "rank": 323,
+    "name": "kolyakaban68^2"
+  },
+  {
+    "rank": 324,
+    "name": "serpent2k",
+    "country": "af"
+  },
+  {
+    "rank": 325,
+    "name": "quiscon",
+    "country": "af"
+  },
+  {
+    "rank": 326,
+    "name": "Ceb",
+    "country": "lb"
+  },
+  {
+    "rank": 327,
+    "name": "viraim"
+  },
+  {
+    "rank": 327,
+    "name": "memorybankss",
+    "country": "af"
+  },
+  {
+    "rank": 329,
+    "name": "."
+  },
+  {
+    "rank": 329,
+    "name": "Pyw",
+    "country": "cn"
+  },
+  {
+    "rank": 329,
+    "name": "THUGGER"
+  },
+  {
+    "rank": 332,
+    "name": "Ahsan",
+    "country": "pk"
+  },
+  {
+    "rank": 333,
+    "name": "elmo^^",
+    "team_id": 10149530,
+    "team_tag": "HU"
+  },
+  {
+    "rank": 333,
     "name": "xdxdxdxd",
     "country": "af"
   },
   {
-    "rank": 331,
+    "rank": 335,
     "name": "phobia",
     "country": "ax"
   },
   {
-    "rank": 332,
-    "name": " expectant",
-    "team_id": 6767142,
-    "team_tag": ".",
-    "country": "al"
+    "rank": 336,
+    "name": "ani-san",
+    "country": "kz"
   },
   {
-    "rank": 333,
+    "rank": 337,
     "name": "XXXXXXXXXXXXX",
     "country": "mn"
   },
   {
-    "rank": 334,
+    "rank": 338,
     "name": "mio",
     "country": "az"
   },
   {
-    "rank": 334,
+    "rank": 338,
     "name": "white",
     "country": "bf"
   },
   {
-    "rank": 334,
-    "name": "Bestie",
-    "country": "af"
-  },
-  {
-    "rank": 334,
+    "rank": 338,
     "name": "ruliationase",
     "country": "af"
   },
   {
-    "rank": 338,
-    "name": "guilty",
-    "country": "al"
-  },
-  {
-    "rank": 338,
+    "rank": 341,
     "name": "Lelis",
     "team_id": 7913999,
     "team_tag": "Midas"
   },
   {
-    "rank": 338,
-    "name": "4erka",
-    "team_id": 10376853,
-    "team_tag": "LFT",
-    "country": "af"
-  },
-  {
-    "rank": 341,
-    "name": "vvj7",
-    "country": "af"
+    "rank": 342,
+    "name": "tired of ups and downs"
   },
   {
     "rank": 342,
-    "name": "SAURON",
-    "country": "tr"
+    "name": "lol",
+    "country": "ax"
   },
   {
-    "rank": 343,
-    "name": "unera",
-    "country": "pk"
-  },
-  {
-    "rank": 343,
+    "rank": 344,
     "name": "SPLINTER"
   },
   {
@@ -1837,100 +1835,100 @@
   },
   {
     "rank": 346,
-    "name": "Pablo",
+    "name": "巫妖王",
+    "country": "bw"
+  },
+  {
+    "rank": 346,
+    "name": "triv1al52",
     "country": "ax"
   },
   {
-    "rank": 347,
-    "name": "Lucky",
-    "team_id": 8514301,
-    "team_tag": "",
-    "country": "rs"
-  },
-  {
     "rank": 348,
-    "name": "Askles^",
-    "country": "by"
-  },
-  {
-    "rank": 349,
     "name": "adz",
     "country": "gb"
   },
   {
     "rank": 349,
-    "name": "Bellator",
-    "country": "af"
-  },
-  {
-    "rank": 351,
     "name": "JG",
     "country": "ph"
   },
   {
-    "rank": 352,
-    "name": "meh-",
-    "country": "af"
+    "rank": 350,
+    "name": "EndoKardo",
+    "country": "ru"
   },
   {
-    "rank": 353,
+    "rank": 351,
     "name": "Bekzhan",
     "country": "kz"
   },
   {
-    "rank": 354,
-    "name": "ani-san",
-    "country": "kz"
+    "rank": 352,
+    "name": "Nytliad",
+    "country": "by"
   },
   {
-    "rank": 355,
+    "rank": 353,
     "name": "wonderkid"
   },
   {
-    "rank": 356,
-    "name": "巫妖王",
-    "country": "bw"
+    "rank": 354,
+    "name": "4erka",
+    "team_id": 10376853,
+    "team_tag": "LFT",
+    "country": "af"
   },
   {
-    "rank": 357,
+    "rank": 355,
     "name": "HardL",
     "country": "kz"
   },
   {
-    "rank": 357,
-    "name": "RJB"
-  },
-  {
-    "rank": 359,
+    "rank": 356,
     "name": "Sneaky",
     "country": "tr"
   },
   {
-    "rank": 359,
+    "rank": 356,
     "name": "дотер",
     "country": "al"
   },
   {
-    "rank": 361,
+    "rank": 358,
     "name": "jee gun",
     "country": "af"
   },
   {
-    "rank": 362,
+    "rank": 359,
+    "name": "Askles^",
+    "country": "by"
+  },
+  {
+    "rank": 359,
     "name": "Nevermine",
     "country": "la"
   },
   {
-    "rank": 362,
+    "rank": 359,
     "name": "Worick"
   },
   {
-    "rank": 364,
+    "rank": 362,
+    "name": "ponyo",
+    "country": "my"
+  },
+  {
+    "rank": 363,
     "name": "bzs",
     "country": "cn"
   },
   {
-    "rank": 365,
+    "rank": 364,
+    "name": "Umind"
+  },
+  {
+    "rank": 364,
     "name": "фыва"
   },
   {
@@ -1943,8 +1941,8 @@
   },
   {
     "rank": 367,
-    "name": "triv1al52",
-    "country": "ax"
+    "name": "Bellator",
+    "country": "af"
   },
   {
     "rank": 369,
@@ -1957,79 +1955,79 @@
   },
   {
     "rank": 371,
+    "name": "Bestie",
+    "country": "af"
+  },
+  {
+    "rank": 372,
+    "name": "Purpurbl4"
+  },
+  {
+    "rank": 373,
     "name": "Oli~",
     "team_id": 10242397,
     "team_tag": "Xipto",
     "country": "my"
   },
   {
-    "rank": 372,
+    "rank": 374,
     "name": "Accel",
     "team_id": 7059562,
     "team_tag": "MYM.Razer",
     "country": "pe"
   },
   {
-    "rank": 372,
+    "rank": 374,
     "name": "Iceberg",
     "country": "at"
   },
   {
-    "rank": 374,
+    "rank": 376,
     "name": "Creepachyo",
     "country": "ru"
   },
   {
-    "rank": 375,
+    "rank": 377,
     "name": "pussy licking polygon",
     "country": "ax"
   },
   {
-    "rank": 375,
+    "rank": 377,
     "name": "Evelone"
   },
   {
-    "rank": 375,
+    "rank": 377,
     "name": "социк",
     "country": "af"
   },
   {
-    "rank": 378,
+    "rank": 380,
     "name": "twitch.tv/4ivan"
   },
   {
-    "rank": 378,
+    "rank": 380,
     "name": "rizza",
     "country": "af"
   },
   {
-    "rank": 380,
+    "rank": 382,
     "name": "inin"
   },
   {
-    "rank": 381,
-    "name": "Nasdaq",
-    "country": "ax"
+    "rank": 383,
+    "name": "Lucky",
+    "team_id": 8514301,
+    "team_tag": "",
+    "country": "rs"
   },
   {
-    "rank": 382,
+    "rank": 384,
     "name": "᲼yue",
     "country": "af"
   },
   {
-    "rank": 382,
-    "name": "tv/azimovdota",
-    "country": "af"
-  },
-  {
-    "rank": 384,
+    "rank": 385,
     "name": "Sacred"
-  },
-  {
-    "rank": 384,
-    "name": "Karl",
-    "team_id": 9247085,
-    "team_tag": "747"
   },
   {
     "rank": 386,
@@ -2038,18 +2036,18 @@
   },
   {
     "rank": 387,
+    "name": "meh-",
+    "country": "af"
+  },
+  {
+    "rank": 388,
     "name": "Kolyada",
     "country": "ru"
   },
   {
-    "rank": 388,
+    "rank": 389,
     "name": "Sovenok",
     "country": "bi"
-  },
-  {
-    "rank": 388,
-    "name": "Dingo",
-    "country": "tr"
   },
   {
     "rank": 390,
@@ -2060,25 +2058,24 @@
     "name": "10кветак"
   },
   {
-    "rank": 390,
-    "name": "ponyo",
-    "country": "my"
-  },
-  {
-    "rank": 393,
+    "rank": 392,
     "name": "протаскивайте"
   },
   {
     "rank": 393,
-    "name": "mental",
-    "team_id": 8062559,
-    "team_tag": "",
-    "country": "cd"
+    "name": "школьник.",
+    "country": "af"
+  },
+  {
+    "rank": 394,
+    "name": "Chocorina"
   },
   {
     "rank": 395,
-    "name": "школьник.",
-    "country": "af"
+    "name": "sheep",
+    "team_id": 9886289,
+    "team_tag": "",
+    "country": "cn"
   },
   {
     "rank": 396,
@@ -2099,375 +2096,377 @@
     "name": "♚I'll Be Back♔ ☭trax☭"
   },
   {
-    "rank": 400,
-    "name": "Chun-Li"
+    "rank": 399,
+    "name": "Pablo",
+    "country": "ax"
   },
   {
-    "rank": 401,
-    "name": "илюха"
+    "rank": 399,
+    "name": "red dress"
   },
   {
     "rank": 402,
-    "name": "*",
-    "country": "af"
+    "name": "Richik"
   },
   {
     "rank": 403,
-    "name": "aquazorre"
+    "name": "Chun-Li"
   },
   {
-    "rank": 403,
-    "name": "x",
-    "team_id": 10282730,
-    "team_tag": "ggsel"
-  },
-  {
-    "rank": 403,
+    "rank": 404,
     "name": "onLiTaL",
     "team_id": 10164236,
     "team_tag": "PC",
     "country": "dz"
   },
   {
+    "rank": 404,
+    "name": "илюха"
+  },
+  {
     "rank": 406,
+    "name": "*",
+    "country": "af"
+  },
+  {
+    "rank": 407,
+    "name": "aquazorre"
+  },
+  {
+    "rank": 407,
+    "name": "x",
+    "team_id": 10282730,
+    "team_tag": "ggsel"
+  },
+  {
+    "rank": 409,
     "name": "krylat",
     "country": "ru"
   },
   {
-    "rank": 407,
+    "rank": 410,
+    "name": "AUT NIHILO"
+  },
+  {
+    "rank": 411,
+    "name": "mental",
+    "team_id": 8062559,
+    "team_tag": "",
+    "country": "cd"
+  },
+  {
+    "rank": 412,
     "name": "lewis",
     "team_id": 7917893,
     "team_tag": "IAP"
   },
   {
-    "rank": 408,
+    "rank": 413,
     "name": "Bignum",
     "team_id": 9964962,
     "team_tag": "GL",
     "country": "ua"
   },
   {
-    "rank": 409,
-    "name": "savior",
-    "team_id": 8673732,
-    "team_tag": "T1",
-    "country": "ru"
-  },
-  {
-    "rank": 409,
-    "name": "sheep",
-    "team_id": 9886289,
-    "team_tag": "",
-    "country": "cn"
-  },
-  {
-    "rank": 411,
-    "name": "Alfeev",
-    "country": "gh"
-  },
-  {
-    "rank": 412,
-    "name": "кал"
-  },
-  {
-    "rank": 412,
-    "name": "Ежик",
-    "team_id": 1464038,
-    "team_tag": "MI"
-  },
-  {
     "rank": 414,
-    "name": "三儿",
-    "team_id": 1037220,
-    "team_tag": "ASDS"
-  },
-  {
-    "rank": 414,
-    "name": "Vitaly 誇り",
-    "country": "pe"
-  },
-  {
-    "rank": 414,
-    "name": "gu changge",
-    "country": "nl"
-  },
-  {
-    "rank": 417,
-    "name": "NLineは",
-    "team_id": 9724050,
-    "team_tag": "",
-    "country": "bh"
-  },
-  {
-    "rank": 418,
-    "name": "the soloist"
-  },
-  {
-    "rank": 418,
-    "name": "red dress"
-  },
-  {
-    "rank": 420,
-    "name": "Owji"
-  },
-  {
-    "rank": 420,
-    "name": "."
-  },
-  {
-    "rank": 420,
-    "name": "iseedeadpeople",
-    "country": "bv"
-  },
-  {
-    "rank": 423,
-    "name": "Chris Jones",
-    "country": "af"
-  },
-  {
-    "rank": 424,
-    "name": "Randall*"
-  },
-  {
-    "rank": 424,
-    "name": "Thedarkestwne"
-  },
-  {
-    "rank": 424,
-    "name": "---"
-  },
-  {
-    "rank": 427,
-    "name": "smertin",
-    "country": "af"
-  },
-  {
-    "rank": 428,
-    "name": "pma"
-  },
-  {
-    "rank": 428,
-    "name": "TAILUNG PRIME",
-    "country": "pe"
-  },
-  {
-    "rank": 428,
-    "name": "CHAD",
-    "country": "ru"
-  },
-  {
-    "rank": 431,
-    "name": "vahui"
-  },
-  {
-    "rank": 432,
-    "name": "Revenge-",
-    "country": "ru"
-  },
-  {
-    "rank": 432,
-    "name": "."
-  },
-  {
-    "rank": 434,
-    "name": "skyscraper",
-    "team_id": 9230394,
-    "team_tag": "BARCELONA"
-  },
-  {
-    "rank": 435,
-    "name": "AUT NIHILO"
-  },
-  {
-    "rank": 435,
-    "name": " Kolyada-",
-    "team_id": 9813997,
-    "team_tag": ""
-  },
-  {
-    "rank": 435,
-    "name": "hzhzdz",
-    "country": "ax"
-  },
-  {
-    "rank": 435,
-    "name": "TaiLung",
-    "country": "pe"
-  },
-  {
-    "rank": 439,
-    "name": "kick/sketcher-borov8",
-    "country": "ua"
-  },
-  {
-    "rank": 439,
-    "name": "MiLAN",
-    "team_id": 7119388,
-    "team_tag": "TSpirit",
-    "country": "ba"
-  },
-  {
-    "rank": 441,
-    "name": "tyman"
-  },
-  {
-    "rank": 442,
     "name": "kae",
     "team_id": 9948367,
     "team_tag": "TSA",
     "country": "ru"
   },
   {
+    "rank": 415,
+    "name": "Ежик",
+    "team_id": 1464038,
+    "team_tag": "MI"
+  },
+  {
+    "rank": 415,
+    "name": "кал"
+  },
+  {
+    "rank": 417,
+    "name": "三儿",
+    "team_id": 1037220,
+    "team_tag": "ASDS"
+  },
+  {
+    "rank": 417,
+    "name": "Vitaly 誇り",
+    "country": "pe"
+  },
+  {
+    "rank": 417,
+    "name": "gu changge",
+    "country": "nl"
+  },
+  {
+    "rank": 420,
+    "name": "tv/azimovdota",
+    "country": "af"
+  },
+  {
+    "rank": 420,
+    "name": "NLineは",
+    "team_id": 9724050,
+    "team_tag": "",
+    "country": "bh"
+  },
+  {
+    "rank": 422,
+    "name": "the soloist"
+  },
+  {
+    "rank": 423,
+    "name": "Dingo",
+    "country": "tr"
+  },
+  {
+    "rank": 423,
+    "name": "."
+  },
+  {
+    "rank": 423,
+    "name": "iseedeadpeople",
+    "country": "bv"
+  },
+  {
+    "rank": 423,
+    "name": "Owji"
+  },
+  {
+    "rank": 427,
+    "name": "SAURON",
+    "country": "tr"
+  },
+  {
+    "rank": 427,
+    "name": "Nasdaq",
+    "country": "ax"
+  },
+  {
+    "rank": 429,
+    "name": "Chris Jones",
+    "country": "af"
+  },
+  {
+    "rank": 430,
+    "name": "Randall*"
+  },
+  {
+    "rank": 430,
+    "name": "Thedarkestwne"
+  },
+  {
+    "rank": 430,
+    "name": "---"
+  },
+  {
+    "rank": 433,
+    "name": "smertin",
+    "country": "af"
+  },
+  {
+    "rank": 434,
+    "name": "pma"
+  },
+  {
+    "rank": 434,
+    "name": "TAILUNG PRIME",
+    "country": "pe"
+  },
+  {
+    "rank": 434,
+    "name": "CHAD",
+    "country": "ru"
+  },
+  {
+    "rank": 437,
+    "name": "Revenge-",
+    "country": "ru"
+  },
+  {
+    "rank": 437,
+    "name": "."
+  },
+  {
+    "rank": 439,
+    "name": "skyscraper",
+    "team_id": 9230394,
+    "team_tag": "BARCELONA"
+  },
+  {
+    "rank": 440,
+    "name": " Kolyada-",
+    "team_id": 9813997,
+    "team_tag": ""
+  },
+  {
+    "rank": 440,
+    "name": "TaiLung",
+    "country": "pe"
+  },
+  {
+    "rank": 442,
+    "name": "kick/sketcher-borov8",
+    "country": "ua"
+  },
+  {
     "rank": 443,
+    "name": "tyman"
+  },
+  {
+    "rank": 444,
     "name": "k1timadopakaz",
     "team_id": 10186370,
     "team_tag": "ys.",
     "country": "ax"
   },
   {
-    "rank": 444,
-    "name": "do6",
-    "country": "th"
-  },
-  {
-    "rank": 444,
+    "rank": 445,
     "name": "123",
     "country": "af"
   },
   {
-    "rank": 446,
+    "rank": 445,
+    "name": "MiLAN",
+    "team_id": 7119388,
+    "team_tag": "TSpirit",
+    "country": "ba"
+  },
+  {
+    "rank": 447,
+    "name": "张邦勤"
+  },
+  {
+    "rank": 448,
+    "name": "lynn"
+  },
+  {
+    "rank": 448,
     "name": "carpe diem",
     "country": "ru"
   },
   {
-    "rank": 446,
-    "name": "lynn"
-  },
-  {
-    "rank": 446,
+    "rank": 448,
     "name": "Eleven"
   },
   {
-    "rank": 446,
+    "rank": 448,
     "name": "DadBu",
     "country": "kr"
   },
   {
-    "rank": 450,
+    "rank": 448,
+    "name": "закон джунглей"
+  },
+  {
+    "rank": 453,
+    "name": "Battousai",
+    "country": "ru"
+  },
+  {
+    "rank": 453,
     "name": "HunTeR-",
     "country": "dz"
   },
   {
-    "rank": 451,
+    "rank": 455,
+    "name": "savior",
+    "team_id": 8673732,
+    "team_tag": "T1",
+    "country": "ru"
+  },
+  {
+    "rank": 455,
     "name": "SIUUUUUU!"
   },
   {
-    "rank": 451,
-    "name": "H2Owned"
+    "rank": 457,
+    "name": "TORONTOTOKYO",
+    "country": "ru"
   },
   {
-    "rank": 453,
+    "rank": 457,
     "name": "michael",
     "country": "ro"
   },
   {
-    "rank": 454,
-    "name": "ALOHADANCE",
-    "country": "ua"
+    "rank": 459,
+    "name": "Karl",
+    "team_id": 9247085,
+    "team_tag": "747"
   },
   {
-    "rank": 455,
+    "rank": 460,
     "name": "Ulnit"
   },
   {
-    "rank": 456,
+    "rank": 461,
     "name": "Василий"
   },
   {
-    "rank": 457,
-    "name": "Purpurbl4"
-  },
-  {
-    "rank": 457,
+    "rank": 462,
     "name": "Cije",
     "team_id": 10340453,
     "team_tag": "LFT",
     "country": "id"
   },
   {
-    "rank": 459,
+    "rank": 463,
     "name": "Tomoe"
   },
   {
-    "rank": 460,
+    "rank": 464,
     "name": "Dante>Awaken"
   },
   {
-    "rank": 461,
+    "rank": 465,
     "name": "ange;l",
     "country": "kr"
   },
   {
-    "rank": 461,
-    "name": "miyake",
-    "country": "fi"
-  },
-  {
-    "rank": 463,
+    "rank": 466,
     "name": "darkniA",
     "team_id": 10282069,
     "team_tag": "CyberHero",
     "country": "af"
   },
   {
-    "rank": 464,
+    "rank": 467,
     "name": "nefrit",
     "country": "ua"
   },
   {
-    "rank": 465,
+    "rank": 468,
+    "name": "vintrex",
+    "country": "af"
+  },
+  {
+    "rank": 469,
     "name": "Оккупай-Педофиля",
     "team_id": 9718254,
     "team_tag": "",
     "country": "al"
   },
   {
-    "rank": 466,
+    "rank": 470,
     "name": "quintessence",
     "team_id": 10014241,
     "team_tag": "TD"
   },
   {
-    "rank": 467,
-    "name": "恐怖利刃",
-    "country": "jp"
-  },
-  {
-    "rank": 467,
-    "name": "Re{Ali}Ty"
-  },
-  {
-    "rank": 469,
-    "name": "Shakh",
-    "country": "kz"
-  },
-  {
-    "rank": 470,
-    "name": "Nytliad",
-    "country": "by"
-  },
-  {
-    "rank": 470,
-    "name": "scie",
-    "country": "by"
+    "rank": 471,
+    "name": "typ1cal"
   },
   {
     "rank": 472,
-    "name": "resolution"
+    "name": "Re{Ali}Ty"
   },
   {
     "rank": 473,
-    "name": "закон джунглей"
+    "name": "Shakh",
+    "country": "kz"
   },
   {
     "rank": 474,
@@ -2480,15 +2479,14 @@
     "country": "af"
   },
   {
-    "rank": 476,
-    "name": "ok",
-    "country": "dz"
+    "rank": 475,
+    "name": "ALOHADANCE",
+    "country": "ua"
   },
   {
     "rank": 477,
-    "name": "death sentence",
-    "team_id": 9116319,
-    "team_tag": ""
+    "name": "ok",
+    "country": "dz"
   },
   {
     "rank": 478,
@@ -2497,106 +2495,110 @@
   },
   {
     "rank": 478,
+    "name": ")",
+    "team_id": 9189055,
+    "team_tag": "",
+    "country": "af"
+  },
+  {
+    "rank": 478,
     "name": "raregods",
     "country": "ru"
   },
   {
-    "rank": 480,
+    "rank": 481,
+    "name": "miyake",
+    "country": "fi"
+  },
+  {
+    "rank": 482,
     "name": "XOTBOX",
     "country": "ua"
   },
   {
-    "rank": 481,
+    "rank": 483,
     "name": "Hotari"
   },
   {
-    "rank": 481,
+    "rank": 483,
     "name": "0"
   },
   {
-    "rank": 483,
+    "rank": 485,
     "name": "Алим (батя)"
   },
   {
-    "rank": 484,
+    "rank": 486,
     "name": "monkey trainer",
     "country": "cn"
   },
   {
-    "rank": 485,
-    "name": "Rigor"
+    "rank": 487,
+    "name": "hzhzdz",
+    "country": "ax"
   },
   {
-    "rank": 486,
+    "rank": 488,
     "name": "LeBronDota"
   },
   {
-    "rank": 487,
+    "rank": 489,
+    "name": "Rigor"
+  },
+  {
+    "rank": 490,
     "name": "суперкот",
     "country": "fk"
   },
   {
-    "rank": 488,
-    "name": "Chocorina"
+    "rank": 490,
+    "name": "♥VoRDJ",
+    "country": "ua"
   },
   {
-    "rank": 489,
+    "rank": 492,
     "name": "armageddon"
   },
   {
-    "rank": 490,
+    "rank": 493,
+    "name": "H2Owned"
+  },
+  {
+    "rank": 494,
     "name": "unnecessary",
     "country": "ru"
   },
   {
-    "rank": 491,
-    "name": "TORONTOTOKYO",
-    "country": "ru"
-  },
-  {
-    "rank": 491,
+    "rank": 495,
     "name": "tsuyrisakura",
     "team_id": 9317517,
     "team_tag": "pudge",
     "country": "ru"
   },
   {
-    "rank": 493,
+    "rank": 496,
     "name": "qjY"
   },
   {
-    "rank": 494,
+    "rank": 497,
     "name": "frank",
     "team_id": 4283203,
     "team_tag": "",
     "country": "af"
   },
   {
-    "rank": 495,
+    "rank": 498,
     "name": "XN"
   },
   {
-    "rank": 496,
+    "rank": 499,
     "name": "ролевая тварь"
   },
   {
-    "rank": 497,
+    "rank": 500,
     "name": "Rasmus_=",
     "team_id": 10322664,
     "team_tag": "SCHMAL",
     "country": "ua"
-  },
-  {
-    "rank": 498,
-    "name": "ayanami"
-  },
-  {
-    "rank": 498,
-    "name": "Richik"
-  },
-  {
-    "rank": 500,
-    "name": "Juice- ",
-    "country": "ru"
   }
 ]
